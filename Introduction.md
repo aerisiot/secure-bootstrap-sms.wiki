@@ -4,7 +4,7 @@ We will create a E2E solution and will cover following:
 * Register device
 * Connect device
 * Bring up OAuth service
-* Bring up device application
+* Configure device application
 * Test E2E solution
 * Conclusion
 
