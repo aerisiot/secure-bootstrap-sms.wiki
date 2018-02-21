@@ -53,4 +53,4 @@ If this is consistent problem for you then you can consider adding the command t
 
 ***
 
-[>>>Integrate device with IoT platform](https://github.com/aerisiot/azure-shouldertap-js/wiki/Integrate-device-with-IoT-platform)
+[>>>Start OAUTH service](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Start-OAUTH-Service)
