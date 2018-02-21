@@ -25,3 +25,7 @@ Main Components
 * Huawei E372 Modem
 * Aeris NEO 2G/3G SIM card
 * Google Cloud account with access to Google IoT Core MQTT interface
+
+***
+
+[>>>Introduction]https://github.com/aerisiot/secure-bootstrap-sms/wiki/Introduction
