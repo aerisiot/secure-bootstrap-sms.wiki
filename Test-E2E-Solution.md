@@ -12,6 +12,10 @@ Running the software on Pi is easy as we have already done all the tools setup. 
 
 $> cd iot-device-app
 
+$> #edit appConfig.json. 
+* Specifically replace "http://localhost:3000" in authUrl and tokenUrl the ngrok endpoint.
+* Update the deviceId value to the value obtained in [Register device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Register-device) step.
+
 $> node app.js
 
 
