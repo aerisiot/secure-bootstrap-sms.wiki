@@ -9,3 +9,6 @@ The Google IoT Core service is still in beta and has limited documentation. Neve
 1. Create device registry under the newly created project and register a new device. Follow [this](https://cloud.google.com/iot/docs/how-tos/devices) link to understand the steps.
 
 Note: Keep the private key generated in step#4 securely. Use the public key while registering the device in registry in step#5. The private key will be used in next section.
+
+***
+[>>>Connect device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Connect-device)
