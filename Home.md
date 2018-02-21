@@ -13,7 +13,7 @@ So the problem at hand is to implement a secure device application bootstrap sol
 1. A slight improvement over #2 is to implement a algorithm in the device application that is known to the service in cloud. The algorithm is used to encode and encrypt the credentials in a certain way when sending them over the wire. The make hacking little difficult but still breaking one device make this approach same as #2.
 1. Many large OEMs resort to PKI along with highly controlled manufacturing process to implement highly secure end to end solution. This solution require hardware security modules to securely store keys and certificates. While this solution provide end to end security that is almost impossible to break, the solution itself is expensive and may not be feasible for all devices, applications and use cases.
 
-In this project we demonstrate how the existing security of Cellular infrastructure could be leverages to implement a secure, cost effective application bootstrap solution. The solution uses AerPort (Aeris Connectivity Management Platform) APIs to implement a 2FA over SMS to securely bootstrap the device application. The solution can be augmented with additional connectivity parameters to improve the security.
+In this project we demonstrate how the existing security of Cellular infrastructure could be leveraged to implement a secure, cost effective application bootstrap solution. The solution uses AerPort (Aeris Connectivity Management Platform) APIs to implement a 2FA over SMS to securely bootstrap the device application. The solution can be augmented with additional connectivity parameters to improve the security.
 
 The project uses Google IoT Core to demonstrate the end to end solution, and include both client and server side code.
 
