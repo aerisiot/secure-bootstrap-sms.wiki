@@ -16,4 +16,4 @@ You can now move over to neo portal to provision the device. Once the device is 
 
 
 ***
-
+[>>>Register device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Register-device)
