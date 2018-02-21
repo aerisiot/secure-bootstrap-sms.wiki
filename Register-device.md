@@ -1,0 +1,1 @@
+The Google IoT Core service is still in beta and has limited documentation. This is good especially when you are getting started. 
