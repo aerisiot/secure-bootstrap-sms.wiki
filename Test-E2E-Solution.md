@@ -33,3 +33,6 @@ The application on device should successfully authenticate with the oauth servic
 
 
 The application on the device can now easily be extended to do more useful things like reporting some sensor events.
+
+***
+[>>>Conclusion](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Conclusion)
