@@ -63,3 +63,6 @@ You can now use the HTTPS forwarding url and try accessing the same "/about" pat
 One last thing before we are done with oauth service setup is to configure the Public/Private keys. The key pair that was generated in previous step should be added to oauth service secrets folder. It is best to rename the files to avoid making code changes. However, feel free to modify the "jwt.js" module in the source to read private key from different file or location.
 
 We are now ready to perform E2E test.
+
+***
+[>>>Test E2E solution](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Test-E2E-solution)
