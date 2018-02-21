@@ -1,5 +1,7 @@
 The E2E setup now looks something like following:
 
+![Secure Bootstrap](https://github.com/aerisiot/secure-bootstrap-sms/blob/master/images/sms-bootstrap.png)
+
 ## Running the oauth service
 
 The oauth service should already be running and you should have the HTTPS ngrok URL with you. It will look something like "https://54a5e4ce.ngrok.io". Note the URL will change everytime you restart ngrok on your machine. So a better solution is always to use a loadbalancer and run your service in cloud.
