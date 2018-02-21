@@ -8,7 +8,7 @@ The oauth service prints detailed logs on console.
 
 ## Running the software on device
 
-Running the software on Pi is easy as we have already done all the tools setup. Just fetch the code (with use git to clone from github or scp to Pi) and run
+Running the software on Pi is easy as we have already done all the tools setup. Just fetch the code (with use git to clone from github or scp to Pi), make couple of config changes and run
 
 $> cd iot-device-app
 
