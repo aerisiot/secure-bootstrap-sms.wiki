@@ -28,4 +28,4 @@ Main Components
 
 ***
 
-[>>>Introduction]https://github.com/aerisiot/secure-bootstrap-sms/wiki/Introduction
+[>>Introduction]https://github.com/aerisiot/secure-bootstrap-sms/wiki/Introduction
