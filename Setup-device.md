@@ -28,4 +28,4 @@ $> nvm install node
 
 
 ***
-
+[>>>Provision connectivity](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Provision-connectivity)
