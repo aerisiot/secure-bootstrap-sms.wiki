@@ -8,3 +8,6 @@ We will create a E2E solution and will cover following:
 * Test E2E solution
 * Conclusion
 
+***
+
+[>>>Setup device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Setup-device)
