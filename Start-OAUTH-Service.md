@@ -8,7 +8,7 @@ The source of service is in [this](https://github.com/aerisiot/secure-bootstrap-
     added 173 packages in 2.429s
     //Start service
     bash-3.2
-    bash-3.2$ node index.j
+    bash-3.2$ node index.js
     [2018/02/21 05:52:57.217] [LOG]   Server running at: http://localhost:3000
 
 
