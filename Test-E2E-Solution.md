@@ -6,7 +6,49 @@ The E2E setup now looks something like following:
 
 The oauth service should already be running and you should have the HTTPS ngrok URL with you. It will look something like "https://54a5e4ce.ngrok.io". Note the URL will change everytime you restart ngrok on your machine. So a better solution is always to use a loadbalancer and run your service in cloud.
 
-The oauth service prints detailed logs on console.
+The oauth service prints detailed logs on console. For eg:
+
+    [2018/02/21 23:55:24.975] [LOG]   ********Received AUTH request  { clientId: 'AER000000XXXXXXX',
+      state: '9299019b-d0a4-4454-88c4-eef09f96b87c',
+      response_type: 'code' } { 'content-type': 'application/json;charset=utf-8',
+      'user-agent': 'axios/0.17.1',
+      'content-length': '101',
+      host: '52b95e8f.ngrok.io',
+      connection: 'close',
+      'x-forwarded-proto': 'https',
+      'x-forwarded-for': '216.3.13.101' }
+    [2018/02/21 23:55:24.978] [LOG]   ********Sending token  NzExMWZiMzktM2Q1ZS00ZjgxLWI1MjctODQ4OWQyMGE3YTZj  by SMS
+    [2018/02/21 23:55:24.978] [LOG]   getNetworkStatus URL = /devices/network/details?    accountID=XXXXXXX&deviceProfileId=AER000000XXXXXXX&email=XXXXXXX&apiKey=XXXXXXX&_=1519286124978
+    [2018/02/21 23:55:24.979] [LOG]   ********Auth Failed: Unauthorized
+    [2018/02/21 23:55:25.830] [LOG]   ********Sent SMS. MessageID =  /000f2348-8e23-1dd4-475b-1fa85a54a300
+    [2018/02/21 23:55:35.681] [LOG]   ********Received AUTH request  { clientId: 'AER000000XXXXXXX',
+      state: '9299019b-d0a4-4454-88c4-eef09f96b87c',
+      response_type: 'code' } { accept: 'application/json, text/plain, */*',
+      'content-type': 'application/json;charset=utf-8',
+      authorization: 'NzExMWZiMzktM2Q1ZS00ZjgxLWI1MjctODQ4OWQyMGE3YTZj',
+      'user-agent': 'axios/0.17.1',
+      'content-length': '101',
+      host: '52b95e8f.ngrok.io',
+      connection: 'close',
+      'x-forwarded-proto': 'https',
+      'x-forwarded-for': '216.3.13.101' }
+    [2018/02/21 23:55:35.682] [LOG]   ********Auth successful. Returning clientSecret to obtain access_token { clientSecret: 'N2ExMmQ3ZmYtMTI5MC00OGI5LWIxNGYtZTJjODIyNWQ3ZDdj' }
+    [2018/02/21 23:55:40.131] [LOG]   ********Received Token Request  { clientId: 'AER000000XXXXXXX',
+      clientSecret: 'N2ExMmQ3ZmYtMTI5MC00OGI5LWIxNGYtZTJjODIyNWQ3ZDdj',
+      grant_type: 'client_credentials' } { accept: 'application/json, text/plain, */*',
+      'content-type': 'application/json;charset=utf-8',
+      'user-agent': 'axios/0.17.1',
+      'content-length': '131',
+      host: '52b95e8f.ngrok.io',
+      connection: 'close',
+      'x-forwarded-proto': 'https',
+      'x-forwarded-for': '216.3.13.101' }
+    [2018/02/21 23:55:40.135] [LOG]   ********Token response =  { access_token:     'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.XXXXXXXXXXXXXX.LRKHCnHZhCQRDK0yioXPsFoSzfRInac47U-YJ74pPZEKiCMecpkQMBEfxVhEh8doFBGI-o198KTFEluw8klxPMZZMlEOno-VGwqhoosyq_NGV6qPEij8kizrFZD0CgI3e4XDEQ-NczOapp2zcgBkd3PnLuwszTr6aqBKvooeNiKaBPaIjBPBlA4nPnyr-6u582bfIfJcJ00cSLERvUWbfPO7OX1al2Vg_F0tv0Y1B23wptHd2or2nnfRx66q_XceWN8aXsrmBslwwcPE93fPZjcPoa9Fbr55bsyai9fcwT4_xfNtaWUT00ftF0ecxp-q2SdhC9zZnQt35VPaMGoUHA',
+      token_type: 'bearer',
+      expires_in: 3600 }
+
+
+
 
 ## Running the software on device
 
