@@ -20,7 +20,7 @@ $> gammu getallsms
 
 We are using JavaScript program language to develop the solution. We need NodeJS on Pi to run the code. While it is possible to install just NodeJS, I would recommend installing [NVM](https://github.com/creationix/nvm) (Node Version Manager) tool that in turn can be used to install the NodeJS. NVM allows you to install multiple versions of NodeJS and also easily change versions. 
 
-$> wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.1/install.sh | bash
+$> wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
 
 $> command -v nvm
 
