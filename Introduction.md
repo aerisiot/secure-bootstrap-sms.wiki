@@ -1,4 +1,4 @@
-We will create a E2E solution and will cover following:
+We will create an end-to-end solution and will cover the following:
 * Setup device
 * Provision connectivity
 * Register device
