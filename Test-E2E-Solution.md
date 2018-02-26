@@ -1,12 +1,12 @@
-The E2E setup now looks something like following:
+The E2E setup now looks something like the following:
 
 ![Secure Bootstrap](https://github.com/aerisiot/secure-bootstrap-sms/blob/master/images/sms-bootstrap.png)
 
 ## Running the oauth service
 
-The oauth service should already be running and you should have the HTTPS ngrok URL with you. It will look something like "https://54a5e4ce.ngrok.io". Note the URL will change everytime you restart ngrok on your machine. So a better solution is always to use a loadbalancer and run your service in cloud.
+The oauth service should already be running and you should have the HTTPS ngrok URL with you. It will look something like "https://54a5e4ce.ngrok.io". Note the URL will change every time you restart ngrok on your machine. So a better solution is always to use a load balancer and run your service in the cloud.
 
-The oauth service prints detailed logs on console. For eg:
+The oauth service prints detailed logs on the console. For example:
 
     [2018/02/21 23:55:24.975] [LOG]   ********Received AUTH request  { clientId: 'AER000000XXXXXXX',
       state: '9299019b-d0a4-4454-88c4-eef09f96b87c',
@@ -50,19 +50,19 @@ The oauth service prints detailed logs on console. For eg:
 
 
 
-## Running the software on device
+## Running the software on the device
 
-Running the software on Pi is easy as we have already done all the tools setup. Just fetch the code (with use git to clone from github or scp to Pi), make couple of config changes and run
+Running the software on Pi is easy as we have already done all the tools setup. Just fetch the code (with use of 'git' to clone from github or scp to Pi), make a couple of config changes and run
 
 $> cd iot-device-app
 
 $> #edit appConfig.json. 
-* Specifically replace "http://localhost:3000" in authUrl and tokenUrl the ngrok endpoint.
-* Update the deviceId value to the value obtained in [Register device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Register-device) step.
+* Specifically replace "http://localhost:3000" in authUrl and tokenUrl with the ngrok endpoint
+* Update the deviceId value to the value obtained in [Register device](https://github.com/aerisiot/secure-bootstrap-sms/wiki/Register-device) step
 
 $> node app.js
 
-Following is the sample log:
+Here is a sample output:
 
     pi@raspberrypi:~/iotapp/secure-bootstrap-sms/iot-device-app $ node app.js 
     [2018/02/22 07:36:45.965] [LOG]   ********Send Auth request:  initial request
@@ -105,7 +105,7 @@ Following is the sample log:
 
 
 
-The application on device should successfully authenticate with the oauth service and use the JWT token returned by the service to authenticate to Google IoT Core MQTT API. You should be able to verify successful authentication and publish on state topic by checking the device "Latest activity" and "Configuration and state history" on Google Console for IoT Core. For eg:
+The application on the device should successfully authenticate with the oauth service and use the JWT token returned by the service to authenticate to Google IoT Core MQTT API. You should be able to verify successful authentication and publish on state topic by checking the device "Latest activity" and "Configuration and state history" on Google Console for IoT Core. For example:
 
     Latest activity
     Heartbeat (MQTT only)	
